@@ -4,8 +4,7 @@ Running DOPE on robot :
 
 On the robot do :
 ```
-1. export ROS_NAMESPACE=head_camera to append /head_camera/ to all head camera topics
-2. roslaunch freenect_launch freenect.launch
+1. roslaunch freenect_launch freenect_tf_prefix.launch camera:=head_camera publish_tf:=false
 ```
  
 On your machine do :
